@@ -28,9 +28,36 @@
 
 <h1><img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/34376b0e-4ae2-4278-9d3d-82e8016a87d6" width="45"> About Me</h1> 
 
-- 👋 I'm Neelanshu, a first-year BTech CSE-AI student passionate about building in space, cybersecurity & AI.
+- 👋 I'm Neelanshu, a BTech CSE-AI student who builds in space tech, cybersecurity and AI.
 - 🚀 President at **Society for Aerospace and Space Technology**.
+- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy and more.
 - 📫 Reach me at: neelanshu.2024@nst.rishihood.edu.in
+
+<h1>🌍 Open Source Contributions</h1>
+
+The status column updates on its own.
+
+| Project | Pull request | What it fixes | Status |
+| --- | --- | --- | --- |
+| Ant Design | [#60114](https://github.com/ant-design/ant-design/pull/60114) | Malay form validation messages left out the field name | ![state](https://img.shields.io/github/pulls/detail/state/ant-design/ant-design/60114?label=) |
+| Ant Design | [#60115](https://github.com/ant-design/ant-design/pull/60115) | Hindi OK button read "well" in every Modal and Popconfirm | ![state](https://img.shields.io/github/pulls/detail/state/ant-design/ant-design/60115?label=) |
+| Ant Design · rc-picker | [#1032](https://github.com/react-component/picker/pull/1032) | Hindi date picker buttons | ![state](https://img.shields.io/github/pulls/detail/state/react-component/picker/1032?label=) |
+| Ant Design · rc-pagination | [#732](https://github.com/react-component/pagination/pull/732) | Hindi pagination text | ![state](https://img.shields.io/github/pulls/detail/state/react-component/pagination/732?label=) |
+| Apache ECharts | [#21926](https://github.com/apache/echarts/pull/21926) | Swedish screen reader label | ![state](https://img.shields.io/github/pulls/detail/state/apache/echarts/21926?label=) |
+| Salt Project | [#71067](https://github.com/saltstack/salt/pull/71067) | sysctl failed for network interfaces with a dot in the name | ![state](https://img.shields.io/github/pulls/detail/state/saltstack/salt/71067?label=) |
+| Salt Project | [#71069](https://github.com/saltstack/salt/pull/71069) | LDAP access rules | ![state](https://img.shields.io/github/pulls/detail/state/saltstack/salt/71069?label=) |
+| MDN Web Docs | [#46987](https://github.com/mdn/content/pull/46987) | CSS grid column docs | ![state](https://img.shields.io/github/pulls/detail/state/mdn/content/46987?label=) |
+| Redux Toolkit | [#5686](https://github.com/reduxjs/redux-toolkit/pull/5686) | Broken links in the docs | ![state](https://img.shields.io/github/pulls/detail/state/reduxjs/redux-toolkit/5686?label=) |
+| Jupyter · ipykernel | [#1618](https://github.com/ipython/ipykernel/pull/1618) | Debugger sent no reply when a request failed | ![state](https://img.shields.io/github/pulls/detail/state/ipython/ipykernel/1618?label=) |
+| Scapy | [#5340](https://github.com/secdev/scapy/pull/5340) | File attribute names were cut short | ![state](https://img.shields.io/github/pulls/detail/state/secdev/scapy/5340?label=) |
+| Quasar | [#18634](https://github.com/quasarframework/quasar/pull/18634) | Hindi editor labels | ![state](https://img.shields.io/github/pulls/detail/state/quasarframework/quasar/18634?label=) |
+| Vant | [#14000](https://github.com/youzan/vant/pull/14000) | Hindi component text | ![state](https://img.shields.io/github/pulls/detail/state/youzan/vant/14000?label=) |
+| NG-ZORRO | [#10089](https://github.com/NG-ZORRO/ng-zorro-antd/pull/10089) | Hindi OK button and other labels | ![state](https://img.shields.io/github/pulls/detail/state/NG-ZORRO/ng-zorro-antd/10089?label=) |
+| Semi Design | [#4126](https://github.com/DouyinFE/semi-design/pull/4126) | Hindi AM/PM and sort labels | ![state](https://img.shields.io/github/pulls/detail/state/DouyinFE/semi-design/4126?label=) |
+| Rails i18n | [#1201](https://github.com/svenfuchs/rails-i18n/pull/1201) | Hindi and Kannada number units were off by 10x or more | ![state](https://img.shields.io/github/pulls/detail/state/svenfuchs/rails-i18n/1201?label=) |
+| Rails i18n | [#1202](https://github.com/svenfuchs/rails-i18n/pull/1202) | Hindi form error messages | ![state](https://img.shields.io/github/pulls/detail/state/svenfuchs/rails-i18n/1202?label=) |
+| Faker | [#2602](https://github.com/joke2k/faker/pull/2602) | Hindi names, titles and city list | ![state](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2602?label=) |
+
 
 <h1><img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="30px" height="38"> Languages and Tools</h1>
 
