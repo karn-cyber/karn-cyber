@@ -30,10 +30,12 @@
 
 - 👋 I'm Neelanshu, a BTech CSE-AI student who builds in space tech, cybersecurity and AI.
 - 🚀 President at **Society for Aerospace and Space Technology**.
-- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Material UI, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy and more.
+- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Quasar, Material UI, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy, DBML, LikeC4 and more.
 - 📫 Reach me at: neelanshu.2024@nst.rishihood.edu.in
 
 <h1>🌍 Open Source Contributions</h1>
+
+**Merged:** [Ant Design #60115](https://github.com/ant-design/ant-design/pull/60115) · [Quasar #18634](https://github.com/quasarframework/quasar/pull/18634)
 
 The status column updates on its own.
 
