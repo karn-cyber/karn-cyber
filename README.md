@@ -59,6 +59,7 @@ The status column updates on its own.
 | Material UI (MUI) | [#50074](https://github.com/mui/material-ui/pull/50074) | Hindi pagination labels, with a test | ![state](https://img.shields.io/github/pulls/detail/state/mui/material-ui/50074?label=) |
 | PrimeFaces locales | [#285](https://github.com/primefaces/primelocale/pull/285) | Hindi labels for PrimeVue, PrimeReact and PrimeNG | ![state](https://img.shields.io/github/pulls/detail/state/primefaces/primelocale/285?label=) |
 | Select2 | [#6529](https://github.com/select2/select2/pull/6529) | Missing Hindi strings and typos | ![state](https://img.shields.io/github/pulls/detail/state/select2/select2/6529?label=) |
+| Scapy | [#5341](https://github.com/secdev/scapy/pull/5341) | SMB pipe names from the endpoint mapper (bug fix with test) | ![state](https://img.shields.io/github/pulls/detail/state/secdev/scapy/5341?label=) |
 | Faker | [#2602](https://github.com/joke2k/faker/pull/2602) | Hindi names, titles and city list | ![state](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2602?label=) |
 
 
