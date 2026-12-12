@@ -30,7 +30,7 @@
 
 - 👋 I'm Neelanshu, a BTech CSE-AI student who builds in space tech, cybersecurity and AI.
 - 🚀 President at **Society for Aerospace and Space Technology**.
-- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy and more.
+- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Material UI, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy and more.
 - 📫 Reach me at: neelanshu.2024@nst.rishihood.edu.in
 
 <h1>🌍 Open Source Contributions</h1>
@@ -56,6 +56,9 @@ The status column updates on its own.
 | Semi Design | [#4126](https://github.com/DouyinFE/semi-design/pull/4126) | Hindi AM/PM and sort labels | ![state](https://img.shields.io/github/pulls/detail/state/DouyinFE/semi-design/4126?label=) |
 | Rails i18n | [#1201](https://github.com/svenfuchs/rails-i18n/pull/1201) | Hindi and Kannada number units were off by 10x or more | ![state](https://img.shields.io/github/pulls/detail/state/svenfuchs/rails-i18n/1201?label=) |
 | Rails i18n | [#1202](https://github.com/svenfuchs/rails-i18n/pull/1202) | Hindi form error messages | ![state](https://img.shields.io/github/pulls/detail/state/svenfuchs/rails-i18n/1202?label=) |
+| Material UI (MUI) | [#50074](https://github.com/mui/material-ui/pull/50074) | Hindi pagination labels, with a test | ![state](https://img.shields.io/github/pulls/detail/state/mui/material-ui/50074?label=) |
+| PrimeFaces locales | [#285](https://github.com/primefaces/primelocale/pull/285) | Hindi labels for PrimeVue, PrimeReact and PrimeNG | ![state](https://img.shields.io/github/pulls/detail/state/primefaces/primelocale/285?label=) |
+| Select2 | [#6529](https://github.com/select2/select2/pull/6529) | Missing Hindi strings and typos | ![state](https://img.shields.io/github/pulls/detail/state/select2/select2/6529?label=) |
 | Faker | [#2602](https://github.com/joke2k/faker/pull/2602) | Hindi names, titles and city list | ![state](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2602?label=) |
 
 
