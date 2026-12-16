@@ -63,6 +63,7 @@ The status column updates on its own.
 | Select2 | [#6529](https://github.com/select2/select2/pull/6529) | Missing Hindi strings and typos | ![state](https://img.shields.io/github/pulls/detail/state/select2/select2/6529?label=) |
 | DBML (Holistics) | [#1087](https://github.com/holistics/dbml/pull/1087) | New feature: composite foreign keys on TablePartial | ![state](https://img.shields.io/github/pulls/detail/state/holistics/dbml/1087?label=) |
 | ReSpec (W3C) | [#5569](https://github.com/speced/respec/pull/5569) | New feature: link to a section through a short term on its heading | ![state](https://img.shields.io/github/pulls/detail/state/speced/respec/5569?label=) |
+| sort-package-json | [#422](https://github.com/keithamus/sort-package-json/pull/422) | New feature: sort the TypeScript 7.1 `typescript` field | ![state](https://img.shields.io/github/pulls/detail/state/keithamus/sort-package-json/422?label=) |
 | LikeC4 | [#3699](https://github.com/likec4/likec4/pull/3699) | Rank rules for nodes inside a container (bug fix) | ![state](https://img.shields.io/github/pulls/detail/state/likec4/likec4/3699?label=) |
 | Faker | [#2602](https://github.com/joke2k/faker/pull/2602) | Hindi names, titles and city list | ![state](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2602?label=) |
 
