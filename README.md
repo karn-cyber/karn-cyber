@@ -30,7 +30,7 @@
 
 - 👋 I'm Neelanshu, a BTech CSE-AI student who builds in space tech, cybersecurity and AI.
 - 🚀 President at **Society for Aerospace and Space Technology**.
-- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Quasar, PrimeFaces, Material UI, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy, DBML, LikeC4, ReSpec (W3C) and more.
+- 🌍 Contributing to open source: bug fixes and translation fixes in Ant Design, Quasar, PrimeFaces, Material UI, Apache ECharts, Salt, MDN Web Docs, Redux Toolkit, Jupyter, Scapy, DBML, LikeC4, ReSpec (W3C), suite2p and more.
 - 📫 Reach me at: neelanshu.2024@nst.rishihood.edu.in
 
 <h1>🌍 Open Source Contributions</h1>
@@ -64,6 +64,7 @@ The status column updates on its own.
 | DBML (Holistics) | [#1087](https://github.com/holistics/dbml/pull/1087) | New feature: composite foreign keys on TablePartial | ![state](https://img.shields.io/github/pulls/detail/state/holistics/dbml/1087?label=) |
 | ReSpec (W3C) | [#5569](https://github.com/speced/respec/pull/5569) | New feature: link to a section through a short term on its heading | ![state](https://img.shields.io/github/pulls/detail/state/speced/respec/5569?label=) |
 | sort-package-json | [#422](https://github.com/keithamus/sort-package-json/pull/422) | New feature: sort the TypeScript 7.1 `typescript` field | ![state](https://img.shields.io/github/pulls/detail/state/keithamus/sort-package-json/422?label=) |
+| suite2p (neuroscience) | [#1285](https://github.com/MouseLand/suite2p/pull/1285) | New feature: option to keep single-photon signal in low-light recordings | ![state](https://img.shields.io/github/pulls/detail/state/MouseLand/suite2p/1285?label=) |
 | LikeC4 | [#3699](https://github.com/likec4/likec4/pull/3699) | Rank rules for nodes inside a container (bug fix) | ![state](https://img.shields.io/github/pulls/detail/state/likec4/likec4/3699?label=) |
 | Faker | [#2602](https://github.com/joke2k/faker/pull/2602) | Hindi names, titles and city list | ![state](https://img.shields.io/github/pulls/detail/state/joke2k/faker/2602?label=) |
 
