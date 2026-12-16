@@ -35,7 +35,7 @@
 
 <h1>🌍 Open Source Contributions</h1>
 
-**Merged:** [Ant Design #60115](https://github.com/ant-design/ant-design/pull/60115) · [Ant Design #60114](https://github.com/ant-design/ant-design/pull/60114) · [Quasar #18634](https://github.com/quasarframework/quasar/pull/18634) · [PrimeFaces #285](https://github.com/primefaces/primelocale/pull/285)
+**Merged:** [Ant Design #60115](https://github.com/ant-design/ant-design/pull/60115) · [Ant Design #60114](https://github.com/ant-design/ant-design/pull/60114) · [Apache ECharts #21926](https://github.com/apache/echarts/pull/21926) · [NG-ZORRO #10089](https://github.com/NG-ZORRO/ng-zorro-antd/pull/10089) · [Quasar #18634](https://github.com/quasarframework/quasar/pull/18634) · [PrimeFaces #285](https://github.com/primefaces/primelocale/pull/285)
 
 The status column updates on its own.
 
@@ -61,7 +61,6 @@ The status column updates on its own.
 | Material UI (MUI) | [#50074](https://github.com/mui/material-ui/pull/50074) | Hindi pagination labels, with a test | ![state](https://img.shields.io/github/pulls/detail/state/mui/material-ui/50074?label=) |
 | PrimeFaces locales | [#285](https://github.com/primefaces/primelocale/pull/285) | Hindi labels for PrimeVue, PrimeReact and PrimeNG | ![state](https://img.shields.io/github/pulls/detail/state/primefaces/primelocale/285?label=) |
 | Select2 | [#6529](https://github.com/select2/select2/pull/6529) | Missing Hindi strings and typos | ![state](https://img.shields.io/github/pulls/detail/state/select2/select2/6529?label=) |
-| Scapy | [#5341](https://github.com/secdev/scapy/pull/5341) | SMB pipe names from the endpoint mapper (bug fix with test) | ![state](https://img.shields.io/github/pulls/detail/state/secdev/scapy/5341?label=) |
 | DBML (Holistics) | [#1087](https://github.com/holistics/dbml/pull/1087) | New feature: composite foreign keys on TablePartial | ![state](https://img.shields.io/github/pulls/detail/state/holistics/dbml/1087?label=) |
 | ReSpec (W3C) | [#5569](https://github.com/speced/respec/pull/5569) | New feature: link to a section through a short term on its heading | ![state](https://img.shields.io/github/pulls/detail/state/speced/respec/5569?label=) |
 | LikeC4 | [#3699](https://github.com/likec4/likec4/pull/3699) | Rank rules for nodes inside a container (bug fix) | ![state](https://img.shields.io/github/pulls/detail/state/likec4/likec4/3699?label=) |
